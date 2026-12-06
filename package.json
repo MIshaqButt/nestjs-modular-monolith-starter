@@ -1,0 +1,36 @@
+{
+  "name": "nestjs-modular-monolith-starter",
+  "version": "1.0.0",
+  "description": "Enterprise NestJS 11 Modular Monolith & Clean Architecture boilerplate with JWT refresh rotation, RBAC, Swagger/OpenAPI, Prisma schema, Redis/BullMQ-ready job queue & Docker Compose.",
+  "author": "Muhammad Ishaq Butt <ishaq.info1@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/jwt": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.0",
+    "@nestjs/swagger": "^11.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.5",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
